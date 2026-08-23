@@ -1,0 +1,265 @@
+LEKTION 1
+Att starta ett sprinklerprojekt
+Innan vi börjar rita sprinkler – vad måste vi veta?
+LEKTIONSTID
+08.30–12.30
+FÖRBEREDELSE
+Orientering + kap. 1, 3 och 4
+ARBETSSÄTT
+Läs – hitta – diskutera – tillämpa
+
+Lektionens huvudfråga: Kan vi starta sprinklerprojekteringen med det underlag vi har?
+
+Den här lektionen handlar om hur ett sprinklerprojekt startar. Du ska inte börja med att placera sprinkler, rita rör eller välja tekniska lösningar. Först ska du förstå projektets förutsättningar, kontrollera vilket underlag som finns, upptäcka vad som saknas och formulera rätt frågor.
+Efter lektionen ska du kunna
+förstå att sprinklerprojektering börjar med kravbild, underlag och projektförutsättningar
+skilja mellan känd information, saknad information, antaganden och beslut
+hitta grundläggande information i orienteringen samt kapitel 1, 3 och 4
+formulera tydliga frågor till beställaren eller projektgruppen
+bedöma vad som kan påbörjas och vilka beslut som måste vänta
+dokumentera projektets startläge och lyfta osäkra frågor vidare
+på en grundläggande nivå beskriva vem som ansvarar för projekteringen och varför projekteringsgranskning genomförs 
+identifiera en brist i projektunderlaget mot regelverket och formulera en lämplig åtgärd
+Före lektionen
+Läs de angivna delarna innan lektionen. Du behöver inte förstå eller minnas allt. Målet är att få en överblick, känna igen viktiga begrepp och kunna hitta tillbaka till rätt avsnitt under lektionen.
+Läsning
+Det här ska du särskilt leta efter
+Orienteringen
+Varför sprinklersystem installeras, systemets roll i brandskyddet och vem som har det övergripande ansvaret.
+Kapitel 1 – Omfattning
+Vad regelverket omfattar och hur SBF 120:9 används tillsammans med SS-EN 12845.
+Kapitel 3 – Termer och definitioner
+Läs kapitlet översiktligt. Leta särskilt efter kravställare, sprinklercentral, sprinklersektion, riskklass och verkningsyta.
+Kapitel 4 – Kontraktsförberedelser och dokumentation
+Läs kapitlet översiktligt. Fokusera på 4.1–4.3. Läs även 4.4.5 och 4.5 översiktligt och leta efter vem som får projektera, vem som ansvarar för projekteringen samt hur projekteringsgranskning och upptäckta brister dokumenteras.
+
+Frågor att fundera på och anteckna inför lektionen
+Vilka uppgifter behöver en sprinklerprojektör innan ritningsarbetet börjar?
+Räcker det att bara ha en planritning? Varför eller varför inte?
+Vad kan gå fel om projektören antar saker för tidigt?
+Vad bör projektören göra när viktig information saknas?
+Varför bör projekteringen granskas av någon som inte själv har utfört den?
+Schema för lektionen
+Tid
+Moment
+Vad vi gör
+08.30–08.40
+Start och introduktion
+Vi går igenom huvudfrågan och lektionens arbetsgång.
+08.40–09.15
+Quiz och gemensam genomgång
+Vi repeterar läsningen och diskuterar svaren.
+09.15–09.20
+Kort paus
+Fem minuter.
+09.20–09.35
+Hitta tillsammans i regelverket
+Läraren visar och vi hittar tillsammans i kapitel 1, 3 och 4.
+09.35–10.20
+Gruppövning steg för steg
+Ni granskar kursprojektet med stöd av regelverket.
+10.20–11.05
+Redovisning och gemensam sammanställning
+Gruppernas svar förs direkt in i klassens gemensamma projektsammanställning.
+11.05–11.10
+Kort paus
+Fem minuter.
+11.10–11.40
+Elevleverans
+Ni dokumenterar projektets startläge med stöd av den gemensamma sammanställningen.
+11.40–12.00
+Summering och exit ticket
+Vi besvarar huvudfrågan och avslutar lektionen.
+12.00–12.30
+Handledning
+Frågor, stöd och färdigställande.
+
+Så arbetar vi under lektionen
+Läs – använd det du förberett före lektionen.
+Hitta – följ lärarens visning och lär dig känna igen rätt kapitel, punkt, tabell, figur eller definition.
+Diskutera – jämför hur ni tolkar informationen.
+Tillämpa – använd reglerna i det gemensamma projektet.
+Dokumentera – skriv vad ni vet, vad som saknas och vad som måste följas upp.
+Fyra viktiga begrepp
+Begrepp
+Enkel förklaring
+Exempel
+Känt
+Något vi faktiskt vet och kan kontrollera i underlaget.
+Planritningen visar att byggnaden har två våningar.
+Saknas
+Något vi behöver veta men ännu inte har fått.
+Det finns ingen uppgift om tillgängligt tryck och flöde.
+Antagande
+Något vi tillfälligt utgår från och måste kontrollera.
+Vi antar tills vidare att lastzonen är frostutsatt.
+Beslut
+Något som är fastställt och får ligga till grund för projekteringen.
+Brandskyddsbeskrivningen anger att hela byggnaden ska sprinklas.
+
+Viktigt om brister och avvikelser: Saknat eller otillräckligt underlag kan vara en brist som ska dokumenteras och åtgärdas. En avvikelse från regelverket ska utredas, dokumenteras och godkännas av berörd kravställare. Eleven ska inte själv besluta om eller godkänna en avvikelse.
+
+08.40–09.15 | Quiz i Kahoot
+09.20–09.35 | Hitta tillsammans i regelverket
+Detta är en lärarledd övning. Läraren visar regelverket på skärm och klassen följer en rad i taget. Öppna den angivna punkten, tabellen, figuren eller bilagan och träna på att känna igen var informationen finns.
+Vi hittar tillsammans
+Öppna här
+Det vi ska känna igen
+Vad regelverket omfattar
+Kapitel 1 – Omfattning
+Vilka system och arbeten som omfattas av standarden och SBF 120.
+Hur SBF-texten ska läsas
+SBF-rutan i kapitel 1
+Markeringarna visar om SBF-texten kompletterar eller ersätter standardtexten eller innehåller tillkommande krav.
+Definitionen av kravställare
+Kapitel 3, definition 3.13
+Vem som kan vara kravställare och vilken roll kravställaren har.
+När kravställaren ska kontaktas
+4.2
+Kravställaren kontaktas tidigt och rådfrågas när riskklassen fastställs.
+Underlag i ett tidigt skede
+4.3
+Vilken information som minst behövs i ett förberedande eller bedömande skede.
+Behörighet och ansvar
+4.4.5
+Vilka som får utföra projektering, vem som ansvarar för hela projekteringen och vad projektören ska kvalitetssäkra.
+Projekteringsgranskning
+4.5.1, 4.5.3 och 4.5.4
+Varför granskningen görs, vad som kontrolleras och hur upptäckta brister dokumenteras.
+Målet är visuell igenkänning: ni ska kunna hitta tillbaka till rätt ställe i regelverket – inte kunna texten eller hänvisningarna utantill.
+09.35–10.20 | Gruppövning: Kan projekteringen starta?
+Ni arbetar i grupper om 3–4 personer. Övningen leds steg för steg och ni arbetar med en uppgift i taget. Använd projektbeskrivningen, ritningar, regelverket och era anteckningar.
+Det gemensamma kursprojektet
+Ett fastighetsbolag planerar en ny lager- och kontorsbyggnad på cirka 12 000 m². Samma förenklade projekt används under hela kursen.
+Byggnaden består av en lagerdel och en sammanbyggd kontorsdel.
+Kontorsdelen har två våningar och innehåller även personalutrymmen och teknikutrymmen.
+Kontoret ska ha undertak. Det finns även ett dolt utrymme ovanför undertaket. Lagerdelen ska ha öppet tak.
+Lagerdelen innehåller Lokal A och Lokal B. Uppgifter om gods, förpackning, plastinnehåll, lagringshöjd och lagringssätt lämnas i lektion 3.
+Området vid lastzonen kan vara ouppvärmt. Dessutom ska det finnas ett kylrum.
+Beställaren har skickat planritningar och vill att sprinklerritningarna påbörjas direkt.
+Inga andra handlingar eller tekniska uppgifter har lämnats tillsammans med planritningarna.
+Avgränsning: Ni ska inte fastställa lagerklass, riskklass, dimensionerande data eller färdig teknisk lösning. Ni ska undersöka om rätt underlag finns för att senare kunna göra dessa bedömningar.
+
+
+Gruppövning – steg för steg
+Steg 1 – Vad vet vi?
+Cirka 5 minuter
+Skriv högst fem uppgifter som faktiskt framgår av projektbeskrivningen.
+Steg 2 – Vad saknas?
+Cirka 7 minuter
+Välj de fem viktigaste uppgifterna som saknas. Använd särskilt 4.3 som stöd. Skriv varför varje uppgift behövs. Markera minst en saknad uppgift som innebär att underlaget inte uppfyller kraven i 4.3 och ange vilken åtgärd som bör vidtas.
+Steg 3 – Vilka frågor ska vi ställa?
+Cirka 10 minuter
+Formulera tre tydliga frågor till beställaren eller projektgruppen. Frågan ska visa exakt vilken uppgift ni behöver och gärna vem som bör svara.
+Steg 4 – Vad kan påbörjas och vad måste vänta?
+Cirka 8 minuter
+Ange två aktiviteter som kan påbörjas utan att fatta slutliga tekniska beslut. Ange också två beslut som måste vänta tills mer underlag finns.
+Steg 5 – Har vi gjort ett antagande?
+Cirka 5 minuter
+Identifiera ett möjligt antagande. Beskriv hur antagandet ska dokumenteras, vem som ska kontrollera det och vilken fråga som behöver skickas.
+Krav på gruppens arbete
+Alla i gruppen ska kunna förklara hur ni har tänkt.
+Svaren ska vara korta och konkreta.
+Om ni inte kan avgöra en fråga ska ni skriva vad som saknas och vem frågan behöver lyftas till.
+Exempel på tydlighet
+Otydlig fråga
+Tydligare fråga
+Hur är det med vattnet?
+Finns ett aktuellt kapacitetsprov som redovisar tillgängligt tryck och flöde för sprinkleranslutningen?
+
+10.20–11.05 | Gruppredovisning och gemensam projektsammanställning
+Detta är ett sammanhängande moment. Alla grupper förbereder samtliga delar, men får en huvudfråga att redovisa. Gruppens svar skrivs direkt in i klassens gemensamma projektsammanställning.
+Så genomför vi momentet
+Del
+Vad vi gör
+1. Korta gruppredovisningar
+Varje grupp redovisar sin huvudfråga på högst tre minuter. Övriga grupper kompletterar kort.
+2. Gemensam sammanställning
+Efter varje svar skriver vi direkt in klassens gemensamma slutsats under rätt rubrik.
+3. Gemensam slutsats
+Vi besvarar lektionens huvudfråga och markerar vilka frågor som behöver följas upp.
+Gemensam projektsammanställning
+Redovisningsområde
+Det gruppen ska förklara
+Vad är känt?
+Vilka uppgifter är fakta och var finns de i underlaget?
+Vad saknas?
+Vilka uppgifter är viktigast och varför behövs de?
+Vilka frågor ska ställas?
+Hur kan frågorna formuleras tydligt och vem bör svara?
+Vad kan påbörjas?
+Vilket arbete kan göras utan att tekniska beslut tas för tidigt?
+Vad måste vänta?
+Vilka beslut saknar tillräckligt underlag?
+Antaganden och risker
+Vilka antaganden har upptäckts och hur ska de kontrolleras?
+Frågor vi använder i diskussionen
+Varför behöver vi veta detta?
+Vad kan bli fel om uppgiften saknas?
+Är detta fakta, ett antagande eller ett beslut?
+Vem bör svara på frågan?
+Kan vi fortsätta med någon del av arbetet utan svaret?
+Vilket senare projekteringsbeslut påverkas?
+Var i regelverket hittar vi stöd för bedömningen?
+Avslutande huvudfråga: Har vi tillräckligt underlag för att börja rita ett färdigt sprinklersystem – eller endast för att granska, ställa frågor och förbereda nästa steg?
+
+11.10–11.40 | Elevleverans
+Fyll i sammanställningen två och två eller i samma grupp som tidigare. Ni får använda den gemensamma sammanställningen från tavlan. Håll svaren korta och tydliga.
+Enkel projektsammanställning – Lektion 1
+Projekt: Ny lager- och kontorsbyggnad, cirka 12 000 m²
+Del
+Gruppens svar
+Tre saker vi vet
+1. ........................................................................................................ 2. ........................................................................................................ 3. ........................................................................................................
+Tre saker som saknas
+1. ........................................................................................................ 2. ........................................................................................................ 3. ........................................................................................................
+Tre frågor som ska ställas
+1. ........................................................................................................ 2. ........................................................................................................ 3. ........................................................................................................
+En sak som kan påbörjas
+............................................................................................................
+Ett beslut som måste vänta
+............................................................................................................
+Ett antagande
+............................................................................................................
+Så ska antagandet kontrolleras
+............................................................................................................
+
+Gruppens slutsats
+☐ Vi har tillräckligt underlag för att påbörja fullständig projektering och fatta nödvändiga tekniska beslut.
+☐ Vi kan börja granska och förbereda projektet, men flera tekniska beslut måste vänta.
+☐ Projektet kan inte påbörjas alls.
+11.40–12.00 | Summering och exit ticket
+Vi jämför gruppernas slutsatser, besvarar lektionens huvudfråga och sammanfattar vad en projektör kan göra när underlaget är ofullständigt.
+Exit ticket
+Svara individuellt med 1–2 meningar:
+Fråga: Vad är det viktigaste du tar med dig från dagens lektion innan ett sprinklerprojekt kan börja?
+
+12.00–12.30 | Handledningstid
+Den sista halvtimmen används för stöd, frågor och färdigställande. Du kan använda tiden till att:
+ställa frågor om projektcaset
+få hjälp att hitta i regelverket
+diskutera skillnaden mellan känt, saknas, antagande och beslut
+förbättra gruppens tekniska frågor
+kontrollera om en fråga behöver lyftas till ansvarig projektör eller kravställare
+färdigställa projektsammanställningen och exit ticket
+Det viktigaste att ta med sig
+Sprinklerprojektering börjar med kravbild, underlag och förutsättningar – inte med sprinklerplacering.
+Planritningar visar byggnadens geometri men inte hela kravbilden.
+SBF 120:9 och SS-EN 12845 ska användas tillsammans.
+Kravställare ska kontaktas tidigt och fastställer riskklassificeringen enligt SBF-texten i 4.2.
+Saknade uppgifter och antaganden ska dokumenteras och följas upp.
+När en fråga ligger utanför din nivå ska du beskriva osäkerheten och lyfta den vidare.
+Behörighet, företagets certifiering och oberoende projekteringsgranskning är delar av projektets kvalitetssäkring. 
+Brister och avvikelser ska dokumenteras och hanteras på rätt nivå. Projektören eller eleven ska inte själv godkänna en avvikelse som kräver kravställarens beslut. 
+Efter lektionen
+Spara gruppens projektsammanställning. Den blir ett enkelt startunderlag för lektion 2, där vi går vidare med sprinklerskyddets omfattning och arbetar med kapitel 5.
+Lektionens arbetsprincip: Läs – hitta – diskutera – tillämpa – dokumentera.
+
+En fråga jag tar med mig till lektion 2
+................................................................................................................................................
+................................................................................................................................................
+................................................................................................................................................
+
+Lektionen behandlar följande lärandemål 1. Förstå hur teoretiska och praktiska aspekter samverkar genom hela projekteringskedjan – från riskanalys till färdig lösning.
+4. Känna till krav och praxis för certifiering, kvalitetssäkring och dokumentation i avancerade projekt.
+8. Granska projekt utifrån regelverk och certifieringskrav, identifiera avvikelser och vidta åtgärder för att säkerställa efterlevnad.

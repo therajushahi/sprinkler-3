@@ -1,0 +1,204 @@
+KURSBESKRIVNING – SPRINKLERPROJEKTERING 3
+Syfte och mål
+Sprinklerprojektering 3 är en fortsättningskurs där studenten först arbetar med sprinklerregelverket
+och därefter tillämpar kunskaperna i praktisk projektering i Revit med MagiCAD 2026.
+Kursen utgår främst från SBF 120:9 och SS-EN 12845. Målet är inte att studenten ska kunna
+regelverket utantill, utan att kunna hitta rätt kapitel, tabell och bilaga samt använda regelverket som
+stöd i grundläggande projekteringsarbete.
+Kursen bygger på ett förenklat lager- och kontorsprojekt. Under kursens första del arbetar
+studenten med projektförutsättningar, omfattning, riskklassificering, dimensionerande data,
+systemtyp, sprinklerplacering och rörnät. Under den praktiska delen modelleras endast de områden
+som är markerade på examinationsritningarna.
+För Godkänt omfattar modelleringen:
+• Lokal B på plan 1
+• den markerade kontorsdelen på plan 2
+För Väl Godkänt tillkommer:
+• det markerade kylrummet med en rimlig frostlösning
+Övriga delar av byggnaden ingår inte i examinationen.
+Kursen genomförs som flipped classroom. Studenten tar del av regelverksläsning, instruktioner
+och inspelade videoklipp före lektionerna. Lektionstiden används främst för genomgångar, övningar
+och handledd projektering.
+Efter avslutad kurs ska studenten bland annat kunna:
+• använda SBF 120:9 och SS-EN 12845 tillsammans
+• hitta relevanta krav, tabeller och bilagor
+• skilja mellan känd information, antaganden och saknade uppgifter
+• göra grundläggande bedömningar av omfattning och riskklass
+• förstå sambandet mellan riskklass och dimensionerande data
+• välja preliminär systemtyp, sprinklersektion och sprinklertyp
+• placera sprinkler med hänsyn till täckningsyta, avstånd och hinder
+• förstå skillnaden mellan enkelmatat och griddat rörnät
+• modellera ett grundläggande sprinklersystem i Revit med MagiCAD
+• skapa en tydlig sprinklerritning och motivera grundläggande projekteringsval i egenkontrollen
+
+BENGT DAHLGREN BRAND & RISK AB
+www.bengtdahlgren.se
+
+info@bengtdahlgren.se
+
+Org. Nr: 556726–7488
+
+Kursstruktur och arbetssätt
+Lektion 1–7: Regelverk och projekteringsförutsättningar
+Under de första sju lektionerna arbetar studenten med samma lager- och kontorsprojekt.
+Arbetssättet följer principen:
+Läs – hitta – diskutera – tillämpa – dokumentera
+Följande områden behandlas:
+• projektstart, underlag och antaganden
+• sprinklerskyddets omfattning
+• riskklassificering
+• dimensionerande data och vattenförsörjning
+• systemtyp, sektioner och sprinklercentral
+• sprinklerplacering och sprinklerval
+• rörnät, hydraulisk grundförståelse och ritningsredovisning
+Elevleveranserna används för formativ återkoppling och som stöd i den praktiska delen, men
+bedöms inte som separata examinationer.
+Lektion 8–12: Praktisk projektering i Revit
+Under den praktiska delen använder studenten tidigare kunskaper från Revit och MagiCAD samt
+inspelat videomaterial.
+Videomaterialet används som stöd för:
+• uppstart av modell
+• placering och anslutning av sprinkler
+• modellering av rörsystem
+• arbete med vyer och ritningsblad
+• textning och export till PDF
+Studenten arbetar individuellt inom det markerade examinationsområdet.
+Modellarbetet omfattar:
+• sprinklerplacering
+• gridsystem i Lokal B
+• enkelmatat rörnät i kontorsdelen
+• sammanhängande rörnät inom respektive sprinklersektion
+• separata huvudmatningar från varje sprinklersektion tillbaka till sprinklercentralen
+• förenklad sprinklercentral med en larmventil per sektion samt ritningsvy, ritningsblad och
+förklaringstext
+För VG tillkommer modellering av det markerade kylrummet med en rimlig frostlösning.
+
+BENGT DAHLGREN BRAND & RISK AB
+www.bengtdahlgren.se
+
+info@bengtdahlgren.se
+
+2 (5)
+
+Examination
+Examinationen är individuell och består av tre obligatoriska delar: Revitmodell, sprinklerritning i
+PDF och egenkontroll med fem teorifrågor. Samtliga tre delar ska nå minst Godkänt och kan inte
+kompensera för varandra. Elevleveranserna från lektion 1–7 används som arbetsunderlag och
+bedöms inte separat.
+1. Revitmodell
+Studenten lämnar in en egen Revitmodell.
+Inom examinationsområdet ska modellen visa:
+• placerade och anslutna sprinkler
+• lämpligt sprinklerval
+• gridsystem i Lokal B
+• enkelmatat rörnät i kontorsdelen
+• sammanhängande rörnät inom respektive sprinklersektion
+• separata huvudmatningar från varje sprinklersektion tillbaka till en egen larmventil i
+sprinklercentralen
+• tydliga sektionsbeteckningar och en fungerande, begripligt uppbyggd modell
+Endast modelleringen inom det markerade examinationsområdet bedöms.
+2. Sprinklerritning i PDF
+Studenten skapar en sprinklerritning från modellen och lämnar in den i PDF-format.
+Ritningen ska innehålla:
+• ritningsram och namnruta
+• projektnamn och studentens namn
+• ritningsnummer, datum och skala
+• sprinkler, rörnät och sektionernas separata huvudmatningar
+• sektionsbeteckning
+• symbol- och förklaringstext
+• sprinklertyp, K-faktor och aktiveringstemperatur
+• riskklass och dimensionerande grunddata
+• tydlig och läsbar redovisning som stämmer överens med modellen
+Någon separat teknisk beskrivning ska inte lämnas in.
+3. Egenkontroll med teorifrågor
+Studenten genomför egenkontrollen individuellt före inlämningen. Den fungerar som kursens korta
+rapport och prövar både kvalitetssäkring och teoretisk förståelse.
+Egenkontrollen omfattar:
+• en praktisk checklista för Revitmodellen och sprinklerritningen
+
+BENGT DAHLGREN BRAND & RISK AB
+www.bengtdahlgren.se
+
+info@bengtdahlgren.se
+
+3 (5)
+
+• fem korta teorifrågor som besvaras med egna ord i egenkontrollen
+• projektunderlag, antaganden och saknade uppgifter
+• riskklassificering och dimensionerande grunddata
+• vattenförsörjning och kapacitet
+• sprinklersektion, zon och kylrummets frostlösning
+• sprinklerplacering och grundläggande hydraulisk förståelse
+Samtliga fem teorifrågor ska besvaras av alla studenter. Frågan om kylrummets frostlösning
+är obligatorisk även för G, men modellering av kylrummet krävs endast för VG. Kvarstående
+fel, avgränsningar och frågor ska dokumenteras i egenkontrollen.
+
+! Godkänt (G)
+För Godkänt ska samtliga tre examinationsdelar nå en grundläggande godtagbar nivå. Mindre
+avgränsade brister kan hanteras genom komplettering. Studenten ska:
+• lämna in en öppningsbar Revitmodell, en läsbar sprinklerritning och en ifylld egenkontroll
+• modellera Lokal B på plan 1 och den markerade kontorsdelen på plan 2
+• placera och ansluta sprinkler i sammanhängande rörnät
+• redovisa gridsystem i Lokal B och enkelmatat rörnät i kontorsdelen
+• visa att varje sprinklersektion har en egen huvudmatning tillbaka till sin larmventil i
+sprinklercentralen
+• använda tydliga sektionsbeteckningar och en begriplig systemprincip
+• ta fram en tydlig sprinklerritning som stämmer överens med modellen
+• genomföra egenkontrollen och besvara samtliga fem teorifrågor med grundläggande
+förståelse
+
+" Väl Godkänt (VG)
+För Väl Godkänt ska samtliga krav för Godkänt vara uppfyllda. Studenten ska dessutom:
+• modellera det markerade kylrummet med en tydlig och rimlig frostlösning
+• ansluta kylrummet till rätt sprinklersektion från ett vattenfyllt rör i uppvärmt område
+• visa god struktur och noggrannhet i modellen
+• visa tydlig överensstämmelse mellan modell och ritning
+• redovisa rörsystem, tekniska uppgifter, sektionsbeteckningar och symboler tydligt
+• motivera teorisvaren tydligt och koppla projektförutsättningarna till valda lösningar
+• identifiera osäkerheter och ange vad som behöver verifieras eller lyftas till ansvarig projektör
+eller kravställare
+
+BENGT DAHLGREN BRAND & RISK AB
+www.bengtdahlgren.se
+
+info@bengtdahlgren.se
+
+4 (5)
+
+VG kräver inte att fler delar av byggnaden modelleras utöver det markerade kylrummet. Skillnaden
+ligger främst i kvalitet, noggrannhet, tydlig redovisning, väl motiverade teorisvar och en rimlig
+frostlösning.
+
+( Inlämning
+'
+&
+%
+$
+#
+Studenten lämnar in:
+• Revitmodell (SP-54-V-001_Förnamn_Efternamn)
+• sprinklerritning i PDF (SP-54-1-001_Förnamn_Efternamn)
+• ifylld egenkontroll med besvarade teorifrågor i PDF (Egenkontroll_Förnamn_Efternamn)
+Filerna ska namnges enligt ovan med elevens egna namn.
+
+- Förväntningar på studenten
+,
++
+*
+)
+För att lyckas i kursen förväntas studenten:
+• delta aktivt under lektionerna, läsa angivna delar av regelverket och se tilldelat videomaterial
+före lektionerna
+• arbeta kontinuerligt med modellen och använda underlagen från kursens teoridel
+• ställa frågor och dokumentera osäkerheter när något är otydligt
+• kontrollera modell, ritning och egenkontroll före inlämning
+Kursen ger en grund för sprinklerprojektering under handledning. Studenten förväntas inte
+självständigt dimensionera komplicerade lager, avancerad vattenförsörjning eller specialsystem.
+
+BENGT DAHLGREN BRAND & RISK AB
+www.bengtdahlgren.se
+
+info@bengtdahlgren.se
+
+5 (5)
+
+
