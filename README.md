@@ -1,23 +1,19 @@
 # Sprinklerprojektering 3
 
-Kursmaterial och lektionsinnehåll för *Sprinklerprojektering 3* (Bengt Dahlgren Brand & Risk).
+Kursmaterial — Bengt Dahlgren Brand & Risk.
 
-## Källor (läs först)
+## Start här
 
-| Fil | Innehåll |
+| Fil | Roll |
 | --- | --- |
-| `sources/Lektion_01_Start_av_sprinklerprojekt.docx` | Befintlig Lektion 1 (original) |
-| `sources/lektion-01-original.txt` | Textutdrag av Lektion 1 |
-| `sources/kursbeskrivning.pdf` / `.txt` | Kursbeskrivning |
-| `references/REGELVERK.md` | Canonicala referenser (SBF 120:9 + SS-EN 12845) |
+| [EPIC.md](EPIC.md) | Goal Spec + Acceptance Criteria |
+| [GitHub epic #1](https://github.com/therajushahi/sprinkler-3/issues/1) | **Source of truth** för arbetet |
+| [sources/lektion-01-original.pdf](sources/lektion-01-original.pdf) | Befintlig Lektion 1 (**final-outcome-referens**) |
+| [sources/kursbeskrivning.pdf](sources/kursbeskrivning.pdf) | Kursbeskrivning |
+| [references/FINAL-OUTCOME.md](references/FINAL-OUTCOME.md) | Hur slutresultatet ska se ut |
+| [references/REGELVERK.md](references/REGELVERK.md) | SBF 120:9 + SS-EN 12845 |
+| `content/lektion-1/` | Leveranskatalog (förbättrad lektion) |
 
-## Canonicala regelverk
-
-- **SBF 120:9** — Sprinklersystem, Brandskyddsföreningen
-- **SS-EN 12845:2015+A1:2020** — Automatic sprinkler systems
-
-Använd **inte** NFPA 13 eller SBN 2002:19 som primär källa i denna kurs.
-
-## Lektion 1 mål
-
-Se GitHub-issue #1 / Midfleet `midfleet-zqg` och `EPIC.md`.
+## Midfleet
+- Issue: `midfleet-zqg` → https://app.midfleet.ai/epics?issue=midfleet-zqg  
+- Classifier: **Education**

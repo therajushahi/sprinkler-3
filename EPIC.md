@@ -51,6 +51,13 @@ En färdig, pedagogisk lektionsplanering med **allt material** som behövs för 
 - [ ] `implementation_ready=true` **endast** när slices levererar filer under `content/lektion-1/` som uppfyller A–E, med mätbara gates per slice
 - [ ] Annars `implementation_ready=false` med explicita gaps
 
+## Källor & final outcome
+- `sources/lektion-01-original.pdf` — befintlig lektion (visuell/strukturell referens för slutprodukt)
+- `sources/kursbeskrivning.pdf` — kurskontext L1–12, examination
+- `sources/lektion-01-original.txt` / `kursbeskrivning.txt` — textutdrag för agenter
+- `references/FINAL-OUTCOME.md` — definition av färdig produkt
+- `references/REGELVERK.md` — tillåtna normer
+
 ## Out of scope
 - Lektion 2–12 fullständigt material
 - Revit/MagiCAD-modellering (lektion 8–12)
