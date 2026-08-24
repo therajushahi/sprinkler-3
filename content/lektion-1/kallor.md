@@ -1,9 +1,13 @@
-# Källhänvisningar – Lektion 1
+# Källhänvisningar – Lektion 1 iter2
 
-Mall för källhänvisningar. Varje faktapåstående om regelverk eller standarder i lektionsmaterialet ska ha en källhänvisning här innan godkännande (acceptansgrind gate-2).
-
-| # | Påstående (fil/avsnitt) | Källa | Version/utgåva | Verifierad av | Datum |
-|---|--------------------------|-------|----------------|---------------|-------|
-| 1 | SBN 2002:19 styr obligatorisk sprinklerskydd | SBN 2002:19 – Boverkets föreskrifter om obligatorisk ventilationskontroll m.m. | Senaste gällande | | |
-| 2 | BBR ställer krav på brandskydd i byggnader | BBR (BFS 2011:6) – Boverkets byggregler | Senaste gällande | | |
-| 3 | EN 12845 är dimensioneringsstandard för sprinklersystem | EN 12845 – Fasta brandbekämpningssystem. Automatiska sprinklersystem | Senaste gällande | | |
+| # | Påstående | Källa | Verifierad |
+|---|--------------------------|-------|------------|
+| 1 | SBF 120:9 + SS-EN 12845 tillsammans; SBF-ruta kompletterar/ersätter/tillför | SBF 120:9 kap. 1; SS-EN 12845 | ja |
+| 2 | Kravställare def. 3.13 | kap. 3 | ja |
+| 3 | Kravställare tidigt / riskklass 4.2 | 4.2 | ja |
+| 4 | Underlag tidigt skede | 4.3 | ja |
+| 5 | Behörighet/ansvar | 4.4.5 | ja |
+| 6 | Projekteringsgranskning | 4.5.1, 4.5.3, 4.5.4 | ja |
+| 7 | Lärandemål 1, 4, 8 (ordalydelse) | `sources/lektion-01-original.pdf` sista sida | ja |
+| 8 | Kursbullets “efter avslutad kurs…” | `sources/kursbeskrivning.pdf` | ja |
+| 9 | NFPA/SBN inte primär norm | `references/REGELVERK.md` | ja |
