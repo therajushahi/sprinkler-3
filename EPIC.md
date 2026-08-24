@@ -1,65 +1,169 @@
-# Epic: Lektion 1 — färdig, kvalitetssäker lektion
+# EPIC: Förfina och kvalitetssäkra lektion 1 – Projektstart och projekteringsförutsättningar
 
-## Goal Spec
+**Iteration:** 2 (course-owner epic)  
+**Repo:** therajushahi/sprinkler-3 · base `main`  
+**Midfleet:** `midfleet-zqg` · Project SPRINKLER-3  
+**GitHub:** #1  
 
-En **färdig, genomgången och kvalitetssäker version av Lektion 1** i kursen *Sprinklerprojektering 3* — en lektion som eleverna faktiskt kan gå på och som ger dem en stabil grund för resten av kursen.
+## Mål
 
-### Kärnbehov
-En färdig, pedagogisk lektionsplanering med **allt material** som behövs för första lektionstillfället.
+Förfina den **befintliga** lektion 1 i kursen Sprinklerprojektering 3 så att den ger en tydlig, nybörjaranpassad och sammanhängande start på kursen.
 
-### Konkret
-1. Lektionen ska vara **tydlig, nybörjaranpassad och sammanhängande**.
-2. Eleverna ska förstå:
-   - vad projektering av sprinkler innebär
-   - hur de använder **SBF 120:9** och **SS-EN 12845**
-   - hur de hanterar osäker information
-3. De ska kunna skilja på: **känt**, **saknat**, **antagande** och **fråga**.
-4. Lektionen ska passa inom **08:30–12:30** med rätt pauser och handledning.
-5. Den ska följa kursens gemensamma struktur (**Läs – hitta – diskutera – tillämpa – dokumentera**) och leda fram till en **elevleverans** (frågelista + enkelt projekterings-PM) som kan användas i lektion 2–7.
+Eleverna ska introduceras till kursprojektet och lära sig att använda sprinklerregelverket som ett arbetsverktyg. De ska kunna skilja mellan kända projektförutsättningar, saknade uppgifter, antaganden och frågor som behöver lyftas till ansvarig projektör eller kravställare.
 
-## Acceptance Criteria (definition of done)
+**Endast nödvändiga ändringar.** Befintligt innehåll som fungerar ska behållas.  
+**Originalfilen får inte skrivas över** innan reviderad version granskats och godkänts av kursansvarig.
 
-### A. Pedagogik & struktur
-- [ ] Schema 08:30–12:30 med start, quiz/genomgång, hitta i regelverket, gruppövning, redovisning, elevleverans, summering/exit ticket, handledning och rimliga pauser
-- [ ] Huvudfråga tydlig: *Kan vi starta sprinklerprojekteringen med det underlag vi har?*
-- [ ] Arbetsform Läs–hitta–diskutera–tillämpa–dokumentera genomgående
-- [ ] Nybörjaranpassat språk (svenska), sammanhängande flöde
+## Huvudfråga (canonical)
 
-### B. Lärandemål
-- [ ] Mätbara lärandemål som speglar: kravbild/underlag, känt/saknat/antagande/fråga (beslut), hitta i kap 1/3/4, formulera frågor till beställare, dokumentera startläge, grund om projekteringsansvar och granskning
-- [ ] Mappning mot kursbeskrivningens mål för lektion 1–7
+> Vilka uppgifter behöver vi ha innan projekteringen kan börja, och hur dokumenterar vi det som är känt, saknas eller behöver kontrolleras?
 
-### C. Regelverk
-- [ ] Endast SBF 120:9 + SS-EN 12845 som primära källor
-- [ ] Tydliga hänvisningar till kap 1, 3, 4 (inkl. 4.1–4.3, 4.4.5, 4.5 där relevant)
-- [ ] Inga felaktiga primärkällor (NFPA 13 / SBN 2002:19 som norm)
+## Bakgrund
 
-### D. Materialpaket (första tillfället)
-- [ ] Lärarhandledning / lektionsplan
-- [ ] Elevmaterial (innehåll + förberedelseläsning)
-- [ ] Quiz eller motsvarande repeterande moment
-- [ ] Gruppövning kopplad till kursprojektet
-- [ ] Mall för elevleverans: frågelista + enkelt projekterings-PM
-- [ ] Exit ticket / summering
-- [ ] Källförteckning
+Sprinklerprojektering 3 = regelverksdel + senare praktisk del. Lektion 1 lägger grunden men behandlar **inte** senare lektioner i detalj.
 
-### E. Kontinuitet
-- [ ] Elevleverans uttryckligen användbar som underlag i lektion 2–7
-- [ ] Gap-analys mot befintlig `sources/lektion-01-original.txt` (behåll / ändra / lägg till)
+Arbetsgång: **Läs – hitta – diskutera – tillämpa – dokumentera.**
 
-### F. implementation_ready
-- [ ] `implementation_ready=true` **endast** när slices levererar filer under `content/lektion-1/` som uppfyller A–E, med mätbara gates per slice
-- [ ] Annars `implementation_ready=false` med explicita gaps
+Målet är **inte** utantillkunskap. Eleverna ska förstå uppbyggnad, följa hänvisningar och se vilka uppgifter som behövs för ett projekteringsbeslut.
 
-## Källor & final outcome
-- `sources/lektion-01-original.pdf` — befintlig lektion (visuell/strukturell referens för slutprodukt)
-- `sources/kursbeskrivning.pdf` — kurskontext L1–12, examination
-- `sources/lektion-01-original.txt` / `kursbeskrivning.txt` — textutdrag för agenter
-- `references/FINAL-OUTCOME.md` — definition av färdig produkt
-- `references/REGELVERK.md` — tillåtna normer
+## Källor (obligatoriska)
 
-## Out of scope
-- Lektion 2–12 fullständigt material
-- Revit/MagiCAD-modellering (lektion 8–12)
-- Publicering i externt LMS
-- Godkännande av avvikelser från regelverket (elev beslutar inte)
+Arbetet ska grundas på:
+
+- SBF 120:9  
+- SS-EN 12845:2015+A1:2020  
+- befintlig lektion 1 (`sources/lektion-01-original.pdf`)  
+- kursbeskrivningen (`sources/kursbeskrivning.pdf`)  
+- kursschemat  
+- kursplanens **nio lärandemål** (formulering **exakt** från kursplanen — får inte skrivas om)  
+- underlagen för det gemensamma lager- och kontorsprojektet  
+- kursens fastställda instruktioner och avgränsningar  
+- `references/WORKFLOW-GATES.md`, `references/REGELVERK.md`
+
+Uppgifter får **inte** hämtas från minnet om de kan kontrolleras i källorna. Saknas/otydligt/motsägelsefullt → dokumentera som **blockerande fråga**.
+
+## Omfattning (grundläggande nivå)
+
+- kursens syfte, upplägg och examination  
+- det gemensamma lager- och kontorsprojektet  
+- sprinklerprojektörens grundläggande arbetsgång  
+- skillnad krav / projektförutsättning / projekteringsbeslut  
+- hur SBF 120:9 och SS-EN 12845 används tillsammans  
+- innehållsförteckning, kapitel, tabeller, bilagor, hänvisningar  
+- att SBF-text kan komplettera, ändra eller lägga till krav vs standarden  
+- vad som är känt i kursprojektet  
+- vilka projektuppgifter som saknas  
+- hur antaganden dokumenteras  
+- hur tydliga frågor formuleras till projektör/kravställare  
+- hur ett enkelt projekterings-PM byggs upp  
+
+## Gemensamt kursprojekt (L1-nivå)
+
+Övergripande: Lokal A/B, kontor/personal, teknik, undertak i delar, öppet tak i lager, kylrum och område med risk för minusgrader, sprinklercentral, vanliga samordningsfrågor.
+
+I L1: **inte** fastställa slutliga riskklasser, systemtyper eller tekniska lösningar — identifiera vad som finns och vad som behöver utredas.
+
+## Avgränsningar (får endast nämnas kort för progression)
+
+- L2 sprinklerskyddets slutliga omfattning  
+- L3 riskklassificering  
+- L4 dimensionerande data / vattenförsörjning  
+- L5 systemtyp / sektionsindelning  
+- L6 sprinklerval / placering  
+- L7 rörnät / hydraulik  
+- detaljerade Revit/MagiCAD-moment  
+- fullständiga projekteringshandlingar  
+- avancerade beräkningar / specialsystem  
+
+## Pedagogiska krav
+
+Konkret, nybörjaranpassat. Tydligt skilja:
+
+- känt underlag  
+- saknat underlag  
+- antagande  
+- fråga  
+- preliminär bedömning  
+- fastställt projekteringsbeslut  
+
+Inga gissningar: saknas underlag → dokumentera osäkerhet + tydlig fråga.
+
+## Lektionstid (hård gate)
+
+- **08.30–12.30** (exakt fyra timmar)  
+- **Alla pauser = 5 minuter**  
+- **Handledning sist = 30 minuter**  
+- Ryms inte innehållet → **minska omfattning**, öka inte tempot  
+
+## Lektionsstruktur (måste finnas)
+
+titel/tema · huvudfråga · syfte och lärandemål · regelverkskoppling · förberedelse/läsanvisningar · frågor att fundera på · tydlig tidsplan · intro kurs+projekt · regelverksorientering · Hitta tillsammans · kort quiz/diskussion med facit · gruppövning · redovisning · elevleverans · summering · exit ticket · handledning  
+
+Quiz = intro/diskussion, **inte** examination. Inte kräva tekniska tabellvärden.
+
+## Hitta tillsammans
+
+Träna: innehållsförteckning, kapiteluppbyggnad, enkel hänvisning, tabeller/bilagor, SBF vs EN, var projektfråga undersöks vidare. Kort — inte full regelverksgenomgång.
+
+## Gruppövning
+
+Sortera projektuppgifter i **fyra kategorier**:
+
+1. Detta vet vi.  
+2. Detta saknas.  
+3. Detta är ett möjligt antagande.  
+4. Detta måste ställas som en fråga.  
+
+Därefter: tydliga frågor · till vem · varför behövs · dokumentera antaganden · påbörja enkelt projekterings-PM.  
+**Inte** kräva riskklass/dimensionering/färdig systemlösning.
+
+## Elevleverans
+
+1. **Frågelista** (saknade/osäkra uppgifter)  
+2. **Enkelt projekterings-PM** minst: projektnamn, övergripande omfattning, tillgängliga underlag, kända förutsättningar, saknade uppgifter, antaganden, frågor, ansvarig per fråga, datum, dokumentstatus  
+
+Ska kunna användas i **lektion 2–7**.
+
+## Arbetsroller → Midfleet roster
+
+| Kursroll | Roster |
+| --- | --- |
+| 1 Regelverksanalytiker | analyst |
+| 2 Lektionsförfattare | implementer (Grok) |
+| 3 Kvalitetsgranskare | epic_reviewer + pr_verifier (Grok, sources gate) |
+| 4 Kursansvarig | product_owner (+ mänsklig godkännande) |
+
+## Godkännandekriterier
+
+- tydlig intro till kurs + projekt  
+- SBF/EN-relation korrekt och enkel  
+- träning i att hitta i regelverket  
+- känt/saknat/antagande/fråga tydligt  
+- inga beslut som hör till senare lektioner  
+- inga detaljerade Revit/avancerade beräkningar  
+- lärandemål **exakt** från kursplan  
+- tid 08.30–12.30, pauser 5 min, handledning 30 min sist  
+- gruppövning → elevleverans  
+- elevleverans användbar L2–7  
+- osäkerheter som tydliga frågor  
+- kursansvarig granskat/godkänt  
+
+## Leveranser (måste finnas i PR)
+
+1. Kort analys av befintlig lektion 1  
+2. Förslag på endast nödvändiga ändringar  
+3. Fullständig reviderad lektion 1  
+4. Facit/vägledning quiz + gruppövning  
+5. Exempel frågelista  
+6. Exempel/mall projekterings-PM  
+7. Kort kvalitetsgranskningsrapport  
+8. Lista kvarstående frågor/osäkerheter  
+9. **Ändringslogg** (vad ändrats och varför)  
+10. Visuellt kontrollerad Word-version om verktyg finns; annars classroom PDF + md  
+
+## Branch / process
+
+- Branch: `feat/midfleet-zqg-lektion-1-iter2` från `main`  
+- Utgå från `sources/lektion-01-original.pdf` — minimal diff  
+- PR till `main`; PDF/Word länkade på GitHub #1  
+- Skriv **inte** över original under `sources/`  
